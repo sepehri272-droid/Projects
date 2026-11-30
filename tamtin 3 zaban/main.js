@@ -1,12 +1,20 @@
-const score = 15
+// const score = 15
 
-if(score >=17 && score <=20){
-    console.log("حیلی حوب")
-}else if(score <17 && score  >=15){
-    console.log("حوب")
-}else if (score <15 && score >=10){
-    console.log("قابل قبول")
-}else if (score <10 && score >=1){
-   console.log( "نیاز به نلاش بیشتز")
+// if(score >=17 && score <=20){
+//     console.log("حیلی حوب")
+// }else if(score <17 && score  >=15){
+//     console.log("حوب")
+// }else if (score <15 && score >=10){
+//     console.log("قابل قبول")
+// }else if (score <10 && score >=1){
+//    console.log( "نیاز به نلاش بیشتز")
+// }
+
+
+
+for (let index  = 0 ; index <= 50; index+2) {
+    
+    console.log(index)
+    
 }
 
