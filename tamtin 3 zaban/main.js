@@ -1,3 +1,5 @@
+       // شرظ ها هستن 
+
 // const score = 15
 
 // if(score >=17 && score <=20){
@@ -11,10 +13,33 @@
 // }
 
 
+       //  حلقه ها
 
-for (let index  = 0 ; index <= 50; index+2) {
+// for (let index  = 0 ; index <= 50; index+2) {
     
-    console.log(index)
+//     console.log(index)
     
-}
+// }
 
+   
+
+
+      // فانکشن return
+
+// function sum(a , b) {
+//     return a + b
+// }
+
+// console.log(sum(70 , 20))
+// console.log(sum(70 , 20))
+// console.log(sum(70 , 20))
+
+
+// فانکشن  پارا متر یا ارگیومنت
+
+// function sayhello(name , age){
+//     console.log("hello" + name)
+//     console.log("my age is " + age)
+// }
+
+// sayhello( " ali " , 18)
