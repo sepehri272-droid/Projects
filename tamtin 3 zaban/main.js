@@ -70,3 +70,21 @@
 // const names =["mohamaad" , "Ali" , "reza" , "sera"]
 
 // console.log(names)
+
+
+// -------------------
+
+// map
+
+// const numbers = [1 , 2 , 3 , 4 , 5 ]
+
+// const adad = numbers.map((n)=>{
+//        return n * 5
+// })
+
+// console.log(adad)
+
+
+
+
+
