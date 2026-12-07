@@ -1,110 +1,109 @@
-*{
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 /* header */
 
-.hed{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    position: fixed;
-    width: 100%;
-    background-color: #1f1916;
+.hed {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  width: 100%;
+  background-color: #1f1916;
 }
 
-#sb{
-     display: flex;
-    align-items: center;
-    justify-content: space-between;
-
+#sb {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 
-#sb h1{
-    margin-left: 125px;
-    padding: 20px;
-    letter-spacing: 1px;
-    font-style: bold;
-    font-weight: 700;
-    font-size: 25px;
-    color: #ffffffb7;
+#sb h1 {
+  margin-left: 125px;
+  padding: 20px;
+  letter-spacing: 1px;
+  font-style: bold;
+  font-weight: 700;
+  font-size: 25px;
+  color: #ffffffb7;
 }
 
-#link{
-   margin-right: 180PX;
-   display: flex;
-   gap: 20px;
+#link {
+  margin-right: 180px;
+  display: flex;
+  gap: 20px;
 }
 
-#link a{
-    text-decoration: none;
-    color: #ffffffb7;
-    font-size: larger;
-    transition: 0.5s;
+#link a {
+  text-decoration: none;
+  color: #ffffffb7;
+  font-size: larger;
+  transition: 0.5s;
 }
 
-#link a:hover{
-     transform: scale(0.9);
-      color: #e09f3e;
+#link a:hover {
+  transform: scale(0.9);
+  color: #e09f3e;
 }
 
 /* section 1 */
 
-.sec1{
-    display: flex;
-    width: 100%;
-    height: 100vh;
-    display: flex;
-      flex-direction: column;
-     text-align: center;
-     justify-content: center;
-    background:linear-gradient(135deg, rgba(20, 15, 12, 0.85), rgba(92, 55, 35, 0.55)),
-     url(img/sec\ 1.jpg) center/cover no-repeat
-    ;
+.sec1 {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  background:
+    linear-gradient(135deg, rgba(20, 15, 12, 0.85), rgba(92, 55, 35, 0.55)),
+    url(img/sec\ 1.jpg) center/cover no-repeat;
 }
 
-#matn{
-     display: flex;
-     flex-direction: column;
-     text-align: center;
-     align-items: center;
-     justify-content: center;
-     gap: 20px;
-     width: 100%;
+#matn {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
 }
 
-#matn h1{
-width: 50%;
-    color: #ffffff;
-     display: flex;
-     max-width: 650px;
-     text-align: center;
-     justify-content: center;
- letter-spacing: 1px;
-    font-style: bold;
-    font-weight: 650;
-    font-size: 35px;
-    line-height: 1.5em;
-    text-transform: uppercase;
+#matn h1 {
+  width: 50%;
+  color: #ffffff;
+  display: flex;
+  max-width: 650px;
+  text-align: center;
+  justify-content: center;
+  letter-spacing: 1px;
+  font-style: bold;
+  font-weight: 650;
+  font-size: 35px;
+  line-height: 1.5em;
+  text-transform: uppercase;
 }
 
-#matn p{
-width: 50%;
-    color: #ffffff;
-     display: flex;
-     text-align: center;
-     justify-content: center;
- letter-spacing: 1px;
-    font-style: bold;
-    font-size: 20px;
-    line-height: 1.5em;
+#matn p {
+  width: 50%;
+  color: #ffffff;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  letter-spacing: 1px;
+  font-style: bold;
+  font-size: 20px;
+  line-height: 1.5em;
 }
 
-#matn button{
-     background-color: #fbeee0;
+#matn button {
+  background-color: #fbeee0;
   border: 2px solid #422800;
   border-radius: 8px;
   box-shadow: #422800 4px 4px 0 0;
@@ -124,8 +123,8 @@ width: 50%;
   transition: 0.5s;
 }
 
-  #matn button:hover {
-  background-color:#e09f3e;
+#matn button:hover {
+  background-color: #e09f3e;
 }
 #matn button:active {
   box-shadow: #422800 2px 2px 0 0;
@@ -134,13 +133,14 @@ width: 50%;
 
 /* section 2 */
 
-.sec2{
-     display: flex;
-    width: 100%;
-    height: 50vh;
-    display: flex;
-      flex-direction: column;
-     text-align: center;
-     justify-content: center;
-     background-color: #1f1916;
+.sec2 {
+  display: flex;
+  width: 100%;
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  background-color: #1f1916;
 }
+
