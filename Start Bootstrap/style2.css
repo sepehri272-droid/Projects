@@ -1,26 +1,59 @@
 /* ============== All set ==============  */
 
-*{
+* {
   padding: 0;
   margin: 0;
   box-sizing: border-box;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   line-height: 1.6;
 }
 
-html{
+html {
   scroll-behavior: smooth;
 }
 
 /* ============== Class All ==============  */
 
-.container{
+.container {
   width: 90%;
   max-width: 1140px;
-  margin:  0 auto;
+  margin: 0 auto;
+}
+
+.divider {
+  width: 60px;
+  height: 3px;
+  margin: 24px auto;
+  background-color: #f4623a;
 }
 /* === */
-.navbar{
+
+/* ============== style btn ==============  */
+
+.btn {
+  display: inline-block;
+  padding: 18px 36px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: uppercase;
+  border: none;
+  transition: 0.5s;
+}
+
+.btn-primary {
+  background-color: #f4623a;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #ff3902b2;
+}
+/* ===== */
+
+/* ============== nav bar ==============  */
+.navbar {
   position: fixed;
   top: 0;
   left: 0;
@@ -29,33 +62,61 @@ html{
   z-index: 100;
 }
 
-.nav-content{
+.nav-content {
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
 }
 
-.logo{
-  font-size: 20px;
+.logo {
+  font-size: 30px;
   font-weight: bold;
   color: black;
   text-decoration: none;
 }
 
-.nav-links{
+.nav-links {
   list-style: none;
   display: flex;
-  gap: 28px;
+  gap: 25px;
 }
 
-.nav-links a{
+.nav-links a {
   color: black;
   text-decoration: none;
   font-weight: 600;
-  font-size: 15px;
+  font-size: 20px;
   transition: 0.5s;
 }
 
-.nav-links a:hover{
-  color: orange;
+.nav-links a:hover {
+  color: #f4623a;
+}
+
+/* ============== hero header==============  */
+
+.hero {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(92, 77, 66, 0.8), rgba(92, 77, 66, 0.8)),
+    url("https://picsum.photos/id/1068/1600/900") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  padding-top: 60px;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: 52px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 32px;
 }
