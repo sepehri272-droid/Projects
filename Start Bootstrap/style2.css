@@ -232,11 +232,11 @@
   letter-spacing: 1px;
   font-style: bold;
   font-weight: 650;
-  font-size: 35px;
+  font-size: 25px;
   line-height: 1.5em;
   text-transform: uppercase;
-  margin-top: 50px;
-  color: #000;
+  margin-top: 80px;
+  color: #ffffff;
 }
 
 .sec4 button{
@@ -269,4 +269,30 @@
 .sec4 button:active {
   box-shadow: #422800 2px 2px 0 0;
   transform: translate(2px, 2px);
+}
+
+.my-box{
+  position: relative;
+  overflow: hidden;
+}
+
+.my-box::after{
+  content: "Project Name";
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 800;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  background-color: #1f1916e6;
+  opacity: 0;
+  inset: 0;
+  transition: 0.5s;
+
+}
+
+.my-box:hover::after{
+opacity: 1;
 }
