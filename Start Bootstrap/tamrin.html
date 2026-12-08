@@ -1,0 +1,197 @@
+<!DOCTYPE html> <!-- به مرورگر می‌گه این فایل از نوع HTML5 هست -->
+<html lang="en"> <!-- شروع کل کدهای سایت؛ زبان صفحه انگلیسیه -->
+
+<head> <!-- مغز سایت (تنظیمات و لینک‌ها اینجا میاد و توی صفحه دیده نمی‌شه) -->
+  <meta charset="UTF-8"> <!-- باعث می‌شه همه حروف و کاراکترها درست نمایش داده بشن -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- سایت رو برای نمایش درست توی موبایل آماده می‌کنه -->
+  <title>Creative - Start Bootstrap</title> <!-- اسمی که بالای تبِ مرورگر نوشته می‌شه -->
+
+  <!-- لینک کتابخونه آیکون‌ها (برای آیکون الماس، لپ‌تاپ، قلب و...) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- وصل کردن فایل CSS خودمون به این فایل HTML -->
+  <link rel="stylesheet" href="tamrin.css">
+</head>
+
+<body> <!-- بدنه‌ی سایت (هر چیزی که کاربر توی صفحه می‌بینه اینجاست) -->
+
+
+  <!-- ================= بخش ۱: نوار منوی بالا (Navbar) ================= -->
+  <nav class="navbar"> <!-- تگ مخصوص منوی بالای سایت -->
+    <div class="container nav-content"> <!-- جعبه برای اینکه منو نچسبه به لبه‌های چپ و راست صفحه -->
+
+      <!-- لوگو که با کلیک روش می‌پره بالای صفحه (روی id="top") -->
+      <a href="#top" class="logo">Start Bootstrap</a>
+
+      <ul class="nav-links"> <!-- لیست لینک‌های منو -->
+        <li><a href="#about">About</a></li> <!-- کلیک کنی می‌ره سراغ سکشن id="about" -->
+        <li><a href="#services">Services</a></li> <!-- کلیک کنی می‌ره سراغ سکشن id="services" -->
+        <li><a href="#portfolio">Portfolio</a></li> <!-- کلیک کنی می‌ره سراغ سکشن id="portfolio" -->
+        <li><a href="#contact">Contact</a></li> <!-- کلیک کنی می‌ره سراغ سکشن id="contact" -->
+      </ul>
+
+    </div>
+  </nav>
+
+
+  <!-- ================= بخش ۲: تصویر اول صفحه (Hero) ================= -->
+  <header id="top" class="hero"> <!-- بخش اول صفحه با کد ملی top -->
+    <div class="container hero-content"> <!-- جعبه‌ی وسط صفحه که متن‌ها توش جمع می‌شن -->
+
+      <h1>Your Favorite Place for Free Bootstrap Themes</h1> <!-- تیتر اصلی و بزرگ سایت -->
+      <hr class="divider"> <!-- اون خطِ نارنجی کوچیک زیر تیتر -->
+      <p>Start Bootstrap can help you build better websites using the Bootstrap framework! Just download a theme and start customizing, no strings attached!</p> <!-- متن توضیح زیر تیتر -->
+      <a href="#about" class="btn btn-primary">Find Out More</a> <!-- دکمه‌ی نارنجی که می‌پره به بخش About -->
+
+    </div>
+  </header>
+
+
+  <!-- ================= بخش ۳: درباره ما (About) ================= -->
+  <section id="about" class="section bg-primary"> <!-- بخش درباره ما با کد ملی about و پس‌زمینه نارنجی -->
+    <div class="container text-center"> <!-- جعبه با متن‌های وسط‌چین -->
+
+      <h2 class="text-white">We've got what you need!</h2> <!-- تیتر سفید -->
+      <hr class="divider divider-light"> <!-- خط جداکننده سفید -->
+      <p class="text-white-75">Start Bootstrap has everything you need to get your new website up and running in no time! Choose one of our open source, free to download, and easy to use themes!</p> <!-- متن سفیدِ کمی کم‌رنگ -->
+      <a href="#services" class="btn btn-light">Get Started!</a> <!-- دکمه سفید که می‌پره به بخش Services -->
+
+    </div>
+  </section>
+
+
+  <!-- ================= بخش ۴: خدمات ما (Services) ================= -->
+  <section id="services" class="section"> <!-- بخش خدمات با کد ملی services -->
+    <div class="container text-center"> <!-- جعبه وسط‌چین -->
+
+      <h2>At Your Service</h2> <!-- تیتر بخش -->
+      <hr class="divider"> <!-- خط نارنجی -->
+
+      <!-- جعبه‌ی پدر که قراره ۴ تا کارت زیر رو کنار هم (توی ۴ ستون) بچینه -->
+      <div class="services-grid">
+
+        <div class="service-box"> <!-- کارت اول -->
+          <i class="fa-regular fa-gem icon"></i> <!-- آیکون الماس -->
+          <h3>Sturdy Themes</h3> <!-- تیتر کارت -->
+          <p>Our themes are updated regularly to keep them bug free!</p> <!-- توضیح کارت -->
+        </div>
+
+        <div class="service-box"> <!-- کارت دوم -->
+          <i class="fa-solid fa-laptop icon"></i> <!-- آیکون لپ‌تاپ -->
+          <h3>Up to Date</h3> <!-- تیتر کارت -->
+          <p>All dependencies are kept current to keep things fresh.</p> <!-- توضیح کارت -->
+        </div>
+
+        <div class="service-box"> <!-- کارت سوم -->
+          <i class="fa-solid fa-globe icon"></i> <!-- آیکون کره زمین -->
+          <h3>Ready to Publish</h3> <!-- تیتر کارت -->
+          <p>You can use this design as is, or you can make changes!</p> <!-- توضیح کارت -->
+        </div>
+
+        <div class="service-box"> <!-- کارت چهارم -->
+          <i class="fa-regular fa-heart icon"></i> <!-- آیکون قلب -->
+          <h3>Made with Love</h3> <!-- تیتر کارت -->
+          <p>Is it really open source if it's not made with love?</p> <!-- توضیح کارت -->
+        </div>
+
+      </div> <!-- پایان جعبه‌ی ۴ ستونه -->
+    </div>
+  </section>
+
+
+  <!-- ================= بخش ۵: گالری عکس‌ها (Portfolio) ================= -->
+  <section id="portfolio" class="portfolio-grid"> <!-- جعبه‌ی پدر که ۶ تا عکس رو ۳ تا بالا و ۳ تا پایین می‌چینه -->
+
+    <!-- هر عکس باید داخل یه div باشه تا بتونیم لایه نارنجی (overlay) رو بندازیم روش -->
+    <div class="portfolio-item"> <!-- قابِ عکس ۱ (پدرِ relative) -->
+      <img src="https://picsum.photos/id/1/650/350" alt="Project 1"> <!-- خودِ عکس -->
+      <div class="overlay"> <!-- لایه نارنجی که روی عکس می‌افته (بچه‌ی absolute) -->
+        <span class="category">Category</span> <!-- متن کوچیکِ بالا -->
+        <span class="project-name">Project Name</span> <!-- متن بزرگِ پایین -->
+      </div>
+    </div>
+
+    <div class="portfolio-item"> <!-- قابِ عکس ۲ -->
+      <img src="https://picsum.photos/id/20/650/350" alt="Project 2">
+      <div class="overlay">
+        <span class="category">Category</span>
+        <span class="project-name">Project Name</span>
+      </div>
+    </div>
+
+    <div class="portfolio-item"> <!-- قابِ عکس ۳ -->
+      <img src="https://picsum.photos/id/180/650/350" alt="Project 3">
+      <div class="overlay">
+        <span class="category">Category</span>
+        <span class="project-name">Project Name</span>
+      </div>
+    </div>
+
+    <div class="portfolio-item"> <!-- قابِ عکس ۴ -->
+      <img src="https://picsum.photos/id/119/650/350" alt="Project 4">
+      <div class="overlay">
+        <span class="category">Category</span>
+        <span class="project-name">Project Name</span>
+      </div>
+    </div>
+
+    <div class="portfolio-item"> <!-- قابِ عکس ۵ -->
+      <img src="https://picsum.photos/id/160/650/350" alt="Project 5">
+      <div class="overlay">
+        <span class="category">Category</span>
+        <span class="project-name">Project Name</span>
+      </div>
+    </div>
+
+    <div class="portfolio-item"> <!-- قابِ عکس ۶ -->
+      <img src="https://picsum.photos/id/250/650/350" alt="Project 6">
+      <div class="overlay">
+        <span class="category">Category</span>
+        <span class="project-name">Project Name</span>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- ================= بخش ۶: نوار مشکی دانلود ================= -->
+  <section class="section bg-dark"> <!-- بخش با پس‌زمینه مشکی -->
+    <div class="container text-center">
+      <h2 class="text-white">Free Download at Start Bootstrap!</h2> <!-- تیتر سفید -->
+      <a href="#top" class="btn btn-light">Download Now!</a> <!-- دکمه سفید -->
+    </div>
+  </section>
+
+
+  <!-- ================= بخش ۷: تماس با ما (Contact) ================= -->
+  <section id="contact" class="section"> <!-- بخش تماس با کد ملی contact -->
+    <div class="container text-center">
+
+      <h2>Let's Get In Touch!</h2> <!-- تیتر -->
+      <hr class="divider"> <!-- خط نارنجی -->
+      <p class="contact-desc">Ready to start your next project with us? Send us a message and we will get back to you as soon as possible!</p> <!-- توضیح -->
+
+      <form class="contact-form"> <!-- تگ فرم برای گرفتن اطلاعات از کاربر -->
+        <input type="text" placeholder="Full name" required> <!-- کادر اسم (required یعنی پر کردنش اجباریه) -->
+        <input type="email" placeholder="Email address" required> <!-- کادر ایمیل -->
+        <input type="tel" placeholder="Phone number" required> <!-- کادر شماره تلفن -->
+        <textarea rows="5" placeholder="Message" required></textarea> <!-- کادر بزرگ برای نوشتن پیام (۵ خط ارتفاع) -->
+        <button type="submit" class="btn btn-primary btn-full">Submit</button> <!-- دکمه‌ی ارسال فرم -->
+      </form>
+
+      <div class="phone-box"> <!-- جعبه‌ی آیکون موبایل و شماره تلفن -->
+        <i class="fa-solid fa-mobile-screen-button"></i> <!-- آیکون گوشی -->
+        <p>+1 (555) 123-4567</p> <!-- شماره تماس -->
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================= بخش ۸: فوتر پایین صفحه (Footer) ================= -->
+  <footer class="footer"> <!-- نوار طوسیِ آخر سایت -->
+    <p>Copyright &copy; 2026 - Company Name</p> <!-- &copy; همون علامت کپی‌رایت © هست -->
+  </footer>
+
+</body>
+</html>
