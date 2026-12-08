@@ -75,17 +75,39 @@
 
 // Array
 
-const numbers = [1 , 2 , 3 , 4 , 5 , 6 , 7 , 8 , 9 , 10]
-const result = numbers.filter((n)=>{
-    return n > 5;
-})
+// const numbers = [1 , 2 , 3 , 4 , 5 , 6 , 7 , 8 , 9 , 10]
+// const result = numbers.filter((n)=>{
+//     return n > 5;
+// })
 // numbers.push(15)
 // numbers.pop()
 //  console.log (numbers)
 
 
+// const names = ["ali", "joe", "yazdan", "abtin","ali", "joe", "yazdan", "abtin","ali", "joe", "yazdan", "abtin","ali", "joe", "yazdan", "abtin","ali", "joe", "yazdan", "abtin","ali", "joe", "yazdan", "abtin"]
 
-    
+
+
+// const user = {
+//     age: 25,
+//     name : "ali"
+// }
+
+// const newusrs = {
+//     ...user,
+//     score: 45,
+//     ftrind :[...names , "mohammad"]
+// }
+
+// console.log(newusrs)
+
+
+
+// let name;
+
+// const fullname = name?? "guest"
+
+// console.log(fullname)
 
 
 
