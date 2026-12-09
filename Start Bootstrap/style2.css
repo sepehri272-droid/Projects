@@ -25,6 +25,7 @@ html {
   height: 3px;
   margin: 24px auto;
   background-color: #f4623a;
+  border: none;
 }
 
 .divider-sefid {
@@ -32,7 +33,9 @@ html {
   height: 3px;
   margin: 24px auto;
   background-color: #ffffff;
+  border: none;
 }
+
 .section {
   padding: 100px 0;
 }
@@ -68,6 +71,7 @@ html {
 .margin-text {
   margin-bottom: 15px;
 }
+
 /* ============== btn style ==============  */
 
 .btn {
