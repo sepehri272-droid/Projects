@@ -64,7 +64,7 @@ html {
 
 .gap {
   display: flex;
-  gap: 12px;
+  gap: 15px;
   flex-direction: column;
 }
 
@@ -209,3 +209,51 @@ html {
 }
 
 /* ============== بخش 4 صفحه چهارم عکس ==============  */
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+
+.portfolio-item {
+  position: relative;
+  overflow: hidden;
+}
+
+.portfolio-item img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(244, 98, 58, 0.721);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  gap: 20px;
+  letter-spacing: 1px;
+}
+
+.overlay:hover{
+  opacity: 1;
+}
+
+.Category{
+  font-size:20px ;
+  font-weight: 550 ;
+}
+
+.Project-Name{
+  font-size:30px ;
+  font-weight: 550 ;
+}
+
