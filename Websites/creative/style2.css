@@ -186,6 +186,7 @@ html {
 
 .hero h1 {
   font-size: 52px;
+  font-weight: 500;
 }
 
 .hero p {
@@ -287,7 +288,7 @@ html {
 }
 
 .Contact-form input,
-.Contact-form textarea{
+.Contact-form textarea {
   font-size: 15px;
   border: 1px solid #000000a2;
   padding: 15px;
@@ -295,37 +296,69 @@ html {
 }
 
 .Contact-form input:focus,
-.Contact-form textarea:focus{
+.Contact-form textarea:focus {
   outline: none;
   border: 2px solid #f4623a;
 }
 
-.phone-box{
+.phone-box {
   margin-top: 100px;
 }
 
-.phone-box .fa-mobile{
+.phone-box .fa-mobile {
   font-size: 30px;
   margin-bottom: 25px;
 }
 
-.phone-box p{
-  font-size:20px;
+.phone-box p {
+  font-size: 20px;
   letter-spacing: 1px;
 }
 
-
 /* ============== footer ==============  */
 
-.footer{
-display: flex;
-text-align: center;
-align-items: center;
-justify-content: center;
-background-color: #cdcdcd4f;
-height:10vh;
+.footer {
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  background-color: #cdcdcd4f;
+  height: 10vh;
 }
 
-.footer p{
+.footer p {
   font-size: 15px;
+}
+
+/* ============== Mobile ==============  */
+
+@media (max-width: 992px){
+
+.servic-grid{
+  grid-template-columns: repeat(2 , 1fr);
+}
+
+.portfolio-grid{
+  grid-template-columns: repeat(2 , 1fr);
+}
+}
+
+
+/* ============== Tablet ==============  */
+
+@media (max-width:600px) {
+  
+  .servic-grid{
+  grid-template-columns: repeat(1 , 1fr);
+}
+
+.portfolio-grid{
+  grid-template-columns: repeat(1 , 1fr);
+}
+
+.hero h1{
+  font-size: 40px;
+  font-weight: 500;
+}
+
 }
