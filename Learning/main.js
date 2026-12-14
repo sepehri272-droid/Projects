@@ -18,6 +18,9 @@ ageinput.addEventListener("change", (e) => {
 });
 
 btn.addEventListener("click", () => {
-  nameinput.textContent = `Name  : ${users.name}`;
-  ageinput.textContent = `Age  : ${users.age}`;
+  nametitle.textContent = `Full Name  : ${users.name}`;
+  agetitle.textContent = `Age  : ${users.age}`;
+
+  agetitle.style.color = "red"
+   nametitle.style.color = "red"
 });
