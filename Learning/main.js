@@ -1,26 +1,23 @@
-const nameinput = document.querySelector("#name");
-const ageinput = document.querySelector("#age");
+const nametitle = document.querySelector("#nameTitle");
+const agetitle = document.querySelector("#ageTitle");
+const nameinput = document.querySelector("#nameinput");
+const ageinput = document.querySelector("#ageinput");
 const btn = document.querySelector("#btn");
-const nametitle = document.querySelector("#nametitle");
-const agetitle = document.querySelector("#agetitle");
 
-const users = {
+const user = {
   name: "",
   age: "",
 };
 
 nameinput.addEventListener("change", (e) => {
-  users.name = e.target.value;
+  user.name = e.target.value;
 });
 
 ageinput.addEventListener("change", (e) => {
-  users.age = e.target.value;
+  user.age = e.target.value;
 });
 
 btn.addEventListener("click", () => {
-  nametitle.textContent = `Full Name  : ${users.name}`;
-  agetitle.textContent = `Age  : ${users.age}`;
-
-  agetitle.style.color = "red"
-   nametitle.style.color = "red"
+  nametitle.textContent = `Name: ${user.name}`;
+  agetitle.textContent = `Age: ${user.age}`;
 });
