@@ -12,6 +12,7 @@ html {
   scroll-behavior: smooth;
 }
 
+
 /* ============== Class All ==============  */
 
 .container {
@@ -122,6 +123,11 @@ html {
 .btn-full {
   width: 100%;
 }
+
+.text-upper{
+  text-transform: uppercase;
+}
+
 
 /* ============== nav bar ==============  */
 .navbar {
