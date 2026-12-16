@@ -103,6 +103,7 @@ html {
 
 .nav-links a:hover {
   color: #1abc9c;
+  transform: scale(2);
 }
 
 /* ==============  hero header ==============  */
@@ -187,4 +188,100 @@ html {
 
 .overlay:hover {
   opacity: 1;
+}
+
+/* ==============  section 2 about ==============  */
+
+.about {
+  background-color: rgba(26, 188, 156, 0.9);
+  display: flex;
+  text-align: center;
+}
+
+.about h1 {
+  font-size: 50px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.service-para {
+  display: flex;
+  text-align: left;
+  align-items: flex-start;
+  max-width: 700px;
+  margin: 30px auto;
+  gap: 100px;
+}
+
+.item-para p {
+  flex: 1;
+  color: #fff;
+  line-height: 1.6;
+  font-size: 20px;
+}
+
+.btn {
+  border: solid 2px #fff;
+  padding: 16px 30px;
+  background-color: transparent;
+  color: #fff;
+  font-size: 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+  transition: 0.5s;
+}
+
+.btn:hover {
+  background-color: #fff;
+  color: #2c3e50;
+}
+
+/* ==============  section 3 CONTACT ==============  */
+
+.Contact {
+  display: flex;
+  text-align: center;
+}
+
+.Contact h1 {
+  font-size: 50px;
+  text-transform: uppercase;
+}
+
+.list-Contact form{
+display: flex;
+flex-direction: column;
+gap: 20px;
+max-width: 800px;
+margin: 20px auto;
+margin-top: 50px;
+}
+
+.list-Contact input,
+.list-Contact textarea{
+padding: 16px 30px;
+border: none;
+border-bottom: solid 1px black;
+overflow: hidden;
+font-size: 20px;
+border-radius: 8px;
+}
+
+
+.btn-form{
+   border: solid 2px #000000;
+  padding: 16px 30px;
+  background-color: transparent;
+  color: #000000;
+  font-size: 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+  transition: 0.5s;
+  max-width: 200px;
+}
+
+.btn-form:hover {
+  background-color: rgba(26, 188, 156, 0.9);
+  color: #2c3e50;
+  border: solid 2px rgba(26, 188, 156, 0.9);
 }
