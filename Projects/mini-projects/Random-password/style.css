@@ -9,8 +9,9 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-direction: column;
   text-align: center;
-  height: 50vh;
+  height: 100vh;
   background-color: #0f172a;
   color: #ffff;
 }
@@ -32,12 +33,13 @@ body {
   border-radius: 8px;
   display: flex;
   color: #f8f1fc;
-  flex-direction: column;
+  justify-content: space-between;
   margin-top: 20px;
+  align-items: center;
 }
 
 .input-pass {
-  width: 300px;
+  width: 100%;
   background-color: transparent;
   border: none;
   outline: none;
@@ -56,12 +58,46 @@ body {
   cursor: pointer;
   margin-top: 20px;
   transition: 0.3s;
+  font-size: large;
 }
 
 .btn:hover {
-  background-color: #0bd08e;
+  background-color: #10b981c6;
 }
 
 .btn:active {
   transform: scale(0.9);
+}
+
+.fa-copy {
+  color: #ffff;
+  z-index: 2;
+  font-size: 25px;
+  margin-right: 20px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.fa-copy:active {
+  transform: scale(0.9);
+}
+
+.fa-copy:hover {
+  color: #ffffffb9;
+}
+
+.alert-container {
+  color: #ffff;
+  position: fixed;
+  top: 10px;
+  background-color: #10b981;
+  display: flex;
+  margin-bottom: 20px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: 2px solid #334155;
+}
+
+.active.alert-container{
+  top: -300px;
 }
