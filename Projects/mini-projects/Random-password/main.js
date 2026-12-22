@@ -3,25 +3,9 @@ const inputEl  = document.querySelector(".input-pass")
 const iconEl  = document.querySelector(".copy-btn")
 const alertEl  = document.querySelector(".alert-container")
 
-
-<<<<<<< HEAD
-
-
-
-
-
-
-
-
-
-
-btnEl.addEventListener("click", () => {
-
-  creatpassword()
-=======
 btnEl.addEventListener("click", ()=> {
   creatpassword();
->>>>>>> dcfb3a90eabbf16a369fd66ff4d757c4cbc5dda0
+
 })
 
 function creatpassword() {
@@ -36,12 +20,6 @@ password += characters.substring(randomNum , randomNum + 1)
   alertEl.innerText = password + " copied!"
 }
 
-<<<<<<< HEAD
-
-
-
-=======
->>>>>>> dcfb3a90eabbf16a369fd66ff4d757c4cbc5dda0
 iconEl.addEventListener("click", () => {
   copypassword();
 
