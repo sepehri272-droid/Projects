@@ -3,7 +3,19 @@ const iconEl = document.querySelector(".copy-btn")
 const alertcontainerEl = document.querySelector(".alert-container")
 const btnEl = document.querySelector(".btn")
 
+
+
+
+
+
+
+
+
+
+
+
 btnEl.addEventListener("click", () => {
+
   creatpassword()
 })
 
@@ -19,6 +31,8 @@ const passlenght = 14
   inputEl.value = password;
   alertcontainerEl.innerText = password + "   copied!   ";
 }
+
+
 
 
 iconEl.addEventListener("click", () => {
