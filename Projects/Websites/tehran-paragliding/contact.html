@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تماس با ما | تهران پاراگلایدینگ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">تهران <span>پاراگلایدینگ</span></a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">صفحه اصلی</a>
+        <a href="tafrihi.html">پرواز تفریحی</a>
+        <a href="amoozesh.html">دوره‌های آموزشی</a>
+        <a href="blog.html">مجله</a>
+        <a href="about.html">درباره ما</a>
+        <a href="contact.html" class="active">تماس با ما</a>
+        <a href="tafrihi.html#reserve-form" class="btn btn-sm">رزرو پرواز</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>تماس با ما</h1>
+      <p>برای هماهنگی پرواز تفریحی، مشاوره دوره‌های آموزشی یا هرگونه سوال با ما در ارتباط باشید</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-3" style="margin-bottom: 50px;">
+        <div class="feature-box">
+          <div class="icon">📞</div>
+          <h4>تلفن و واتساپ</h4>
+          <p><a href="tel:09125464037" dir="ltr" style="font-weight:700; color: var(--primary);">0912 546 4037</a></p>
+        </div>
+        <div class="feature-box">
+          <div class="icon">📧</div>
+          <h4>ایمیل</h4>
+          <p>info@tehranparagliding.com</p>
+        </div>
+        <div class="feature-box">
+          <div class="icon">📍</div>
+          <h4>موقعیت پرواز</h4>
+          <p>سایت‌های پروازی تهران و اطراف (هماهنگی پس از رزرو)</p>
+        </div>
+      </div>
+
+      <div class="form-container">
+        <h2>ارسال پیام مستقیم</h2>
+        <p>پیام شما مستقیم به واتساپ مدیریت ارسال می‌شود.</p>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="contactName">نام شما:</label>
+            <input type="text" id="contactName" required placeholder="نام و نام خانوادگی">
+          </div>
+          <div class="form-group">
+            <label for="contactPhone">شماره تماس:</label>
+            <input type="tel" id="contactPhone" required placeholder="0912xxxxxxx">
+          </div>
+          <div class="form-group">
+            <label for="contactMsg">متن پیام:</label>
+            <textarea id="contactMsg" rows="4" required placeholder="سوال یا پیام خود را بنویسید..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">ارسال پیام در واتساپ</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <p>📞 تماس و واتساپ: <a href="tel:09125464037" dir="ltr">0912 546 4037</a> | تمامی حقوق برای تهران پاراگلایدینگ محفوظ است © 1405</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

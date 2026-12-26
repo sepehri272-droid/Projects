@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دوره‌های آموزشی پاراگلایدر | تهران پاراگلایدینگ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">تهران <span>پاراگلایدینگ</span></a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">صفحه اصلی</a>
+        <a href="tafrihi.html">پرواز تفریحی</a>
+        <a href="amoozesh.html" class="active">دوره‌های آموزشی</a>
+        <a href="blog.html">مجله</a>
+        <a href="about.html">درباره ما</a>
+        <a href="contact.html">تماس با ما</a>
+        <a href="tafrihi.html#reserve-form" class="btn btn-sm">رزرو پرواز</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>دوره‌های آموزشی پاراگلایدر</h1>
+      <p>از اولین گام‌ها روی زمین تا پرواز مستقل و حرفه‌ای در آسمان</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-3">
+        <div class="course-card">
+          <span class="badge">سطح ۱ | Beginner</span>
+          <h3>دوره مبتدی</h3>
+          <p>مناسب علاقه‌مندانی که هیچ پیش‌زمینه‌ای در پرواز ندارند. آشنایی با تجهیزات، کنترل بال روی زمین (گراند هندلینگ) و اولین پروازهای کوتاه تحت نظارت مستقیم مربی.</p>
+          <ul class="course-list">
+            <li>✓ آموزش تئوری اصول پرواز و ایمنی</li>
+            <li>✓ تمرین عملی کنترل بال روی زمین</li>
+            <li>✓ تیک‌آف و فرود ایمن با هدایت بی‌سیم</li>
+          </ul>
+          <a href="#course-form" class="btn btn-outline-dark btn-block">مشاوره و ثبت‌نام</a>
+        </div>
+
+        <div class="course-card featured">
+          <span class="badge">سطح ۲ | Intermediate</span>
+          <h3>دوره متوسط (مستقل)</h3>
+          <p>مخصوص هنرجویانی که دوره مبتدی را گذرانده‌اند. یادگیری تکنیک‌های دقیق‌تر پرواز، شناخت جریان‌های هوایی و رسیدن به مهارت پرواز مستقل و ایمن.</p>
+          <ul class="course-list">
+            <li>✓ پرواز در سایت‌های بلندتر</li>
+            <li>✓ آشنایی با ترمال و ریج‌سواری</li>
+            <li>✓ مدیریت شرایط مختلف پروازی</li>
+          </ul>
+          <a href="#course-form" class="btn btn-primary btn-block">مشاوره و ثبت‌نام</a>
+        </div>
+
+        <div class="course-card">
+          <span class="badge">سطح ۳ | Advanced</span>
+          <h3>دوره حرفه‌ای</h3>
+          <p>طراحی‌شده برای خلبانان مستقلی که می‌خواهند مهارت خود را به سطح بالاتر ببرند و در پروازهای مسافت (XC) و شرایط چالش‌برانگیز تسلط کامل پیدا کنند.</p>
+          <ul class="course-list">
+            <li>✓ تکنیک‌های پیشرفته ترمال‌گیری</li>
+            <li>✓ برنامه‌ریزی پروازهای مسافت (XC)</li>
+            <li>✓ مانورهای کنترلی و ایمنی پیشرفته</li>
+          </ul>
+          <a href="#course-form" class="btn btn-outline-dark btn-block">مشاوره و ثبت‌نام</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-light" id="course-form">
+    <div class="container">
+      <div class="form-container">
+        <h2>درخواست مشاوره دوره‌های آموزشی</h2>
+        <p>دوره مورد نظر خود را انتخاب کنید تا برای مشاوره رایگان و شرایط ثبت‌نام با شما تماس بگیریم.</p>
+
+        <form id="amoozeshForm">
+          <div class="form-group">
+            <label for="cName">نام و نام خانوادگی:</label>
+            <input type="text" id="cName" required placeholder="مثلاً: رضا کریمی">
+          </div>
+          <div class="form-group">
+            <label for="cPhone">شماره تماس:</label>
+            <input type="tel" id="cPhone" required placeholder="0912xxxxxxx">
+          </div>
+          <div class="form-group">
+            <label for="cLevel">دوره مورد نظر:</label>
+            <select id="cLevel">
+              <option value="دوره مبتدی (Beginner)">دوره مبتدی (Beginner)</option>
+              <option value="دوره متوسط / مستقل (Intermediate)">دوره متوسط / مستقل (Intermediate)</option>
+              <option value="دوره حرفه‌ای (Advanced)">دوره حرفه‌ای (Advanced)</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">ارسال درخواست مشاوره</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-bottom">
+      <p>📞 تماس و واتساپ: <a href="tel:09125464037" dir="ltr">0912 546 4037</a> | تمامی حقوق برای تهران پاراگلایدینگ محفوظ است © 1405</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
