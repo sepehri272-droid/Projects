@@ -1,28 +1,27 @@
-const btnEl = document.querySelectorAll("button")
-const inputEl = document.querySelector("#result")
+const btnEl = document.querySelectorAll("button");
+const inputEl = document.querySelector("#result");
 
-for (let index = 0; index < btnEl.length; index ++ ){
-    btnEl[index].addEventListener("click", () => {
-        const buttonvalue = btnEl[index].textContent; 
-        if (buttonvalue === "C") {
-            clear();
-        } else if (buttonvalue === "=") {
-            calculateresult()
-        } else {
-            appendvalue(buttonvalue)
-        }
-})
+for (let index = 0; index < btnEl.length; index++) {
+  btnEl[index].addEventListener("click", () => {
+    const buttonvalue = btnEl[index].textContent;
+    if (buttonvalue === "C") {
+      clear();
+    } else if (buttonvalue === "=") {
+      calculateresult();
+    } else {
+      appendvalue(buttonvalue);
+    }
+  });
 }
 
-
 function clear() {
-    inputEl.value = ""
+  inputEl.value = "";
 }
 
 function calculateresult() {
-      inputEl.value = eval( inputEl.value)
+  inputEl.value = eval(inputEl.value);
 }
 
 function appendvalue(buttonvalue) {
-    inputEl.value += buttonvalue
+  inputEl.value += buttonvalue;
 }
