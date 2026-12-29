@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پرواز تفریحی دونفره | تهران پاراگلایدینگ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">تهران <span>پاراگلایدینگ</span></a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">صفحه اصلی</a>
+        <a href="tafrihi.html" class="active">پرواز تفریحی</a>
+        <a href="amoozesh.html">دوره‌های آموزشی</a>
+        <a href="blog.html">مجله</a>
+        <a href="about.html">درباره ما</a>
+        <a href="contact.html">تماس با ما</a>
+        <a href="#reserve-form" class="btn btn-sm">رزرو پرواز</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>پرواز تفریحی دونفره با مربی</h1>
+      <p>هیجان پرواز آزاد در آسمان بدون نیاز به هیچ‌گونه تجربه قبلی</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2 align-center">
+      <div>
+        <h2>پرواز تفریحی (تندم) چگونه است؟</h2>
+        <p class="text-body">
+          در پرواز تفریحی دونفره، شما در صندلی جلو و مربی حرفه‌ای در صندلی عقب می‌نشیند. تمام کنترل بال، بلند شدن (تیک‌آف) و فرود بر عهده‌ی مربی است و شما فقط باید چند قدم بدوید و بعد از آن در آسمان از آرامش و منظره‌ی بی‌نظیر لذت ببرید.
+        </p>
+        <div class="price-box">
+          <span>هزینه پرواز تفریحی دونفره:</span>
+          <strong>تماس برای استعلام قیمت روز</strong>
+          <small>شامل تجهیزات کامل ایمنی و هماهنگی سایت پروازی (فیلم‌برداری در صورت تمایل)</small>
+        </div>
+      </div>
+
+      <div class="video-wrapper">
+        <video controls poster="https://images.unsplash.com/photo-1503220317375-aaad61436b1b?auto=format&fit=crop&w=800&q=80">
+          <source src="flight.mp4" type="video/mp4">
+          مرورگر شما از پخش ویدیو پشتیبانی نمی‌کند.
+        </video>
+        <p class="video-caption">لحظاتی از پروازهای تفریحی تیم تهران پاراگلایدینگ</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">نکات مهم قبل از پرواز</h2>
+      <div class="grid-3">
+        <div class="note-card">
+          <h4>👟 لباس و کفش مناسب</h4>
+          <p>حتماً کفش ورزشی راحت (مناسب دویدن روی شیب) و لباس راحت متناسب با فصل بپوشید.</p>
+        </div>
+        <div class="note-card">
+          <h4>⚖️ شرایط سنی و وزنی</h4>
+          <p>محدودیت سنی خاصی وجود ندارد و افراد با وزن استاندارد (معمولاً بین ۳۰ تا ۱۱۰ کیلوگرم) می‌توانند پرواز کنند.</p>
+        </div>
+        <div class="note-card">
+          <h4>🌤️ شرایط آب‌وهوایی</h4>
+          <p>پرواز کاملاً وابسته به سرعت و جهت باد است؛ در صورت نامساعد بودن هوا، زمان پرواز به روز دیگری موکول می‌شود.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reserve-form">
+    <div class="container">
+      <div class="form-container">
+        <h2>رزرو پرواز تفریحی</h2>
+        <p>مشخصات خود را وارد کنید تا مستقیم به واتساپ مربی ارسال شود و زمان پرواز هماهنگ گردد.</p>
+
+        <form id="tafrihiForm">
+          <div class="form-group">
+            <label for="name">نام و نام خانوادگی:</label>
+            <input type="text" id="name" required placeholder="مثلاً: علی محمدی">
+          </div>
+          <div class="form-group">
+            <label for="phone">شماره تماس:</label>
+            <input type="tel" id="phone" required placeholder="0912xxxxxxx">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="weight">وزن تقریبی (کیلوگرم):</label>
+              <input type="number" id="weight" required placeholder="مثلاً: 75">
+            </div>
+            <div class="form-group">
+              <label for="count">تعداد نفرات:</label>
+              <input type="number" id="count" value="1" min="1" max="10" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="notes">توضیحات یا روز پیشنهادی (اختیاری):</label>
+            <textarea id="notes" rows="3" placeholder="مثلاً: برای پنجشنبه یا جمعه این هفته"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">آماده پرواز هستم 🪂</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-bottom">
+      <p>📞 تماس و واتساپ: <a href="tel:09125464037" dir="ltr">0912 546 4037</a> | تمامی حقوق برای تهران پاراگلایدینگ محفوظ است © 1405</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
