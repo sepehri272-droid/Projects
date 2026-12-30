@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #05070d;
+  overflow: hidden;
+  position: relative;
+}
+
+.bg-glow {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  filter: blur(110px);
+  opacity: 0.45;
+  z-index: 0;
+  animation: floatGlow 6s ease-in-out infinite alternate;
+}
+
+.glow-1 {
+  background: #8b5cf6;
+  transform: translate(-120px, 80px);
+}
+
+.glow-2 {
+  background: #ec4899;
+  transform: translate(120px, -80px);
+  animation-delay: 1.5s;
+}
+
+@keyframes floatGlow {
+  0% {
+    transform: translate(-100px, 60px) scale(0.95);
+  }
+  100% {
+    transform: translate(100px, -60px) scale(1.1);
+  }
+}
+
+.login-wrapper {
+  position: relative;
+  z-index: 1;
+  padding: 2px;
+  border-radius: 26px;
+  overflow: hidden;
+  box-shadow: 
+    0 0 35px rgba(139, 92, 246, 0.3),
+    0 0 60px rgba(236, 72, 153, 0.2);
+}
+
+.login-wrapper::before {
+  content: '';
+  position: absolute;
+  inset: -50%;
+  background: conic-gradient(from 0deg, transparent, #8b5cf6, #ec4899, transparent 40%);
+  animation: spinBorder 4s linear infinite;
+}
+
+@keyframes spinBorder {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.login-box {
+  position: relative;
+  width: 340px;
+  padding: 40px 28px 34px;
+  border-radius: 24px;
+  background: rgba(14, 14, 24, 0.94);
+  backdrop-filter: blur(16px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.avatar {
+  width: 74px;
+  height: 74px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #c4b5fd;
+  filter: drop-shadow(0 0 14px rgba(168, 85, 247, 0.65));
+  margin-bottom: 6px;
+}
+
+.avatar svg {
+  width: 68px;
+  height: 68px;
+}
+
+.input-group {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(168, 85, 247, 0.25);
+  transition: all 0.25s ease;
+}
+
+.input-group:focus-within {
+  border-color: #ec4899;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 16px rgba(236, 72, 153, 0.35);
+}
+
+.input-group .icon {
+  width: 20px;
+  height: 20px;
+  color: #c4b5fd;
+  flex-shrink: 0;
+}
+
+.input-group input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #f3f4f6;
+  font-size: 0.98rem;
+}
+
+.input-group input::placeholder {
+  color: #9ca3af;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 6px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #7c3aed, #a855f7, #ec4899);
+  background-size: 200% auto;
+  color: #ffffff;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+}
+
+.login-btn:hover {
+  background-position: right center;
+  transform: translateY(-2px);
+  box-shadow: 0 0 28px rgba(236, 72, 153, 0.65);
+}
+
+.login-btn:active {
+  transform: scale(0.97);
+}
